@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+click/
+jobs/
+.env
+.env.*
+*.key
+demo/out/
+demo/*.mp4
+demo/work/
