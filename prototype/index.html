@@ -3,49 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d1116">
+  <meta name="theme-color" content="#080d16">
   <meta name="description" content="Explore Cypher, the evidence-backed coding task factory for AI agents. Inspect five verified Harbor tasks, deterministic gates, mutation scores, and calibration runs.">
   <title>Cypher — Models propose. Code decides.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./redesign.css">
+  <link rel="stylesheet" href="./slate.css">
+  <script src="./gsap.min.js" defer></script>
+  <script src="./ScrollTrigger.min.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
   <div class="grid-glow" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#top" aria-label="Cypher home"><span class="brand-mark">C<span class="brand-spark">✦</span></span><span>CYPHER</span></a>
+    <a class="brand" href="#top" aria-label="Team Cypher home">CYPHER<span class="brand-underscore">_</span></a>
     <nav aria-label="Main navigation">
       <a href="#pipeline">How it works</a>
       <a href="#explorer">Task explorer</a>
       <a href="#proof">Proof</a>
     </nav>
-    <a class="nav-cta" href="https://github.com/EklavyaJain1/Cypher_" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+    <a class="nav-cta github-button" href="https://github.com/EklavyaJain1/Cypher_" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5A11.5 11.5 0 0 0 8.36 22c.58.11.79-.25.79-.56v-2.15c-3.22.7-3.9-1.37-3.9-1.37-.53-1.35-1.3-1.71-1.3-1.71-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.57-.3-5.27-1.29-5.27-5.73 0-1.27.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.07 0 0 .97-.31 3.16 1.18A11 11 0 0 1 12 4.03c.98 0 1.97.13 2.89.39 2.19-1.49 3.16-1.18 3.16-1.18.63 1.6.23 2.78.11 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.7 5.43-5.28 5.72.42.37.78 1.1.78 2.22v3.08c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg> GITHUB</a>
   </header>
 
   <main id="top">
     <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-orbit" aria-hidden="true"><span>10</span><span>GATES</span></div>
       <div class="hero-content">
-        <div class="eyebrow"><span class="live-dot"></span> INNODATA AI HACKATHON 2026 <span class="eyebrow-divider">/</span> TRACK 1</div>
-        <h1 id="hero-title">Models propose.<br><em>Code decides.</em></h1>
-        <p class="hero-lead">Cypher turns real open-source code into benchmark tasks for AI coding agents. Every shipped task survives deterministic checks, deliberate bugs, and real student attempts.</p>
+        <div class="eyebrow">01 / THE CODING TASK FACTORY <span class="eyebrow-divider">·</span> TRACK 1</div>
+        <h1 id="hero-title"><span>Proof before</span><br><em>package.</em></h1>
+        <p class="hero-lead">AI can propose a coding task. Cypher makes it earn its place: fail without a solution, pass with one, protect 2,434 existing tests, then survive deliberate bugs.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#explorer">Explore the prototype <span aria-hidden="true">↗</span></a>
-          <a class="button button-quiet" href="./demo.html">Watch demo <span aria-hidden="true">▶</span></a>
+          <a class="arrow-fill" href="#explorer"><span class="arrow-fill__label">INSPECT THE FIVE TASKS</span><span class="arrow-fill__reveal" aria-hidden="true">INSPECT THE FIVE TASKS</span><span class="arrow-fill__circle" aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="./demo.html">WATCH THE DEMO</a>
         </div>
-        <div class="hero-foot"><span class="pulse-line"></span> BUILT ON <strong>PALLETS/CLICK 8.5.1</strong><span class="foot-separator"></span> PACKAGED FOR <strong>HARBOR 0.25</strong></div>
+        <div class="hero-foot">PALLETS / CLICK 8.5.1 <span class="foot-separator"></span> HARBOR 0.25 <span class="foot-separator"></span> MODELS PROPOSE. CODE DECIDES.</div>
       </div>
-      <div class="hero-visual" aria-label="Cypher pipeline preview">
-        <div class="visual-top"><span><i class="tiny-dot red"></i><i class="tiny-dot yellow"></i><i class="tiny-dot green"></i></span><span>cypher / verified run</span><span>● RECORDED DATA</span></div>
+      <div class="hero-visual" data-tilt aria-label="Interactive Cypher verification dashboard">
+        <div class="visual-top"><span><i class="tiny-dot red"></i><i class="tiny-dot yellow"></i><i class="tiny-dot green"></i></span><span>CYPHER / VERIFIED RUN</span><span>● RECORDED EVIDENCE</span></div>
         <div class="terminal-line prompt">$ CYPHER_REPLAY=1 python -m cypher run</div>
-        <div class="terminal-line muted">Loading click @ cf19179e8e2f...</div>
+        <div class="terminal-line muted">Repository: pallets/click @ cf19179e8e2f</div>
         <div class="terminal-line"><span class="terminal-green">✓</span> Baseline locked <span class="terminal-faint">2,434 regression tests</span></div>
-        <div class="terminal-line"><span class="terminal-green">✓</span> 10 deterministic gates <span class="terminal-faint">passed</span></div>
+        <div class="terminal-line"><span class="terminal-green">✓</span> Deterministic verification <span class="terminal-faint">10 / 10 gates</span></div>
         <div class="terminal-line"><span class="terminal-green">✓</span> AST mutation <span class="terminal-faint">111 / 112 killed</span></div>
         <div class="terminal-line"><span class="terminal-green">✓</span> Student calibration <span class="terminal-faint">easy → hard</span></div>
-        <div class="terminal-success"><span>SHIP</span><strong>5 / 5 verified tasks</strong><span class="terminal-arrow">↗</span></div>
-        <div class="visual-caption">Recorded results from committed evidence · Reproducible offline</div>
+        <div class="terminal-success"><span>SHIP</span><strong>5 / 5 verified Harbor tasks</strong><span class="terminal-arrow">↗</span></div>
+        <div class="visual-caption">Move your pointer to inspect in 3D · Recorded project evidence</div>
       </div>
     </section>
 
@@ -87,6 +92,6 @@
       <div class="replay-callout"><div><span class="kicker">RUN IT YOURSELF</span><strong>One command. Five identical tasks.</strong><p>Clone the repository and follow the README setup, then use cached responses to replay the task factory offline.</p></div><code>CYPHER_REPLAY=1 python -m cypher run --repo work/click --drafts-dir drafts --count 5 --no-harden</code><button id="copy-command" type="button" aria-label="Copy replay command">Copy command</button></div>
     </section>
   </main>
-  <footer class="footer shell"><span class="brand"><span class="brand-mark">C<span class="brand-spark">✦</span></span><span>CYPHER</span></span><p>Models propose. Code decides.</p><span>TEAM CYPHER · INNODATA AI HACKATHON 2026</span></footer>
+  <footer class="footer shell"><span class="brand">CYPHER<span class="brand-underscore">_</span></span><p>Models propose. Code decides.</p><span>INNODATA AI HACKATHON 2026 · TRACK 1</span></footer>
 </body>
 </html>
